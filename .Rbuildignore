@@ -1,0 +1,8 @@
+^LICENSE$
+^README\.md$
+^demo$
+^\.git$
+^\.gitignore$
+^\.github$
+^.*\.Rproj$
+^\.Rproj\.user$

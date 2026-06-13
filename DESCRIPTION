@@ -1,0 +1,28 @@
+Package: SkewTIOT
+Type: Package
+Title: Joint Longitudinal and Informative-Observation-Time Model with Skew-t Random Effects
+Version: 1.2
+Date: 2026-06-10
+Author: Dayu Sun
+Maintainer: Dayu Sun <dayusun@iu.edu>
+Description: Monte-Carlo ECM estimator for a joint multivariate-longitudinal /
+    informative-observation-time model with multivariate skew-t random effects.
+License: GPL (>= 2)
+URL: https://github.com/dayusun/SkewTIOT
+BugReports: https://github.com/dayusun/SkewTIOT/issues
+Encoding: UTF-8
+Imports:
+    Rcpp (>= 1.0.11),
+    expm,
+    sn,
+    reReg,
+    MASS,
+    pracma,
+    future,
+    doParallel
+LinkingTo: Rcpp, RcppArmadillo
+Depends:
+    foreach
+Suggests:
+    survival,
+    mvtnorm

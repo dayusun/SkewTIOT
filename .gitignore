@@ -1,0 +1,18 @@
+# Compiled C++ / shared objects
+src/*.o
+src/*.so
+src/*.dll
+src/*.rds
+*.tar.gz
+
+# R session/workspace
+.RData
+.RData*
+.Rhistory
+.Rproj.user/
+.Ruserdata
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
